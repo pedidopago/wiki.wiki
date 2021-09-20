@@ -25,7 +25,11 @@ Bem-vindo(a) a wiki do Pedido Pago!
 
 Links úteis:
 
-Figma: https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=29%3A1058
+Fluxograma:
+
+Tela em alta fidelidade: https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=29%3A1058
+
+Sugestão de API:
 
 Swagger (staging): https://swagger.com/pedidopago/financeiro/relatorio
 
@@ -38,6 +42,3 @@ Related issue:
 > [Proposta de API para servir tela de relatório financeiro](https://github.com/pedidopago/pp-website/issues/21)
 >
 > [Relacionar as rotas para tela de relatório financeiro](https://github.com/pedidopago/api/issues/394)
-
-
-
