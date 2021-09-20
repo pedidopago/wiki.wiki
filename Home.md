@@ -2,4 +2,4 @@ Welcome to the wiki wiki!
 
 Relação de telas da interface administrativa
 
-Financeiro
+[Financeiro](https://github.com/pedidopago/wiki/wiki/Financeiro)
