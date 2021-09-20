@@ -1,5 +1,7 @@
-Welcome to the wiki Pedido Pago!
+Bem-vindo(a) a wiki do Pedido Pago!
 
-Relação de telas da interface administrativa
+# Interfaces do E-commerce
 
-[Financeiro](https://github.com/pedidopago/wiki/wiki/Financeiro)
+# Interfaces Administrativas
+## Financeiro
+### Relatórios
