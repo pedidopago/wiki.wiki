@@ -1,4 +1,4 @@
-Welcome to the wiki wiki!
+Welcome to the wiki Pedido Pago!
 
 Relação de telas da interface administrativa
 
