@@ -1,5 +1,4 @@
-# Listagem de interfaces administrativas
-
+# Interfaces
 ## Pedidos
 
 ## Clientes
@@ -32,6 +31,18 @@
 
 ### Visual
 
-### Integrações
+### (Tela de) Integrações
 
-### Regras de Negócio
+### Gestão
+
+## Áreas periféricas
+
+### Cabeçalho
+
+### Menu lateral
+
+### Área de suporte
+
+### Footer
+
+# Integrações
