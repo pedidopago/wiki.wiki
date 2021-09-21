@@ -13,3 +13,4 @@ Bem-vindo(a) a wiki do Pedido Pago!
 9. Front: consumir as APIs para trazer as funcionalidades da tela
 10. Eng. Requisitos: controle de qualidade, verificação dos testes
 11. CS/ Mngt/ Marketing: comunicação com os clientes da funcionalidade entregue, preparar videos explicativos, etc..
+12. CS/ Mngt/ Marketing/ Design: feedback do resultado de negócio obtido das funcionalidades entregues.
