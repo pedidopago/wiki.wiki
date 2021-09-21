@@ -1,7 +1,6 @@
 Bem-vindo(a) a wiki do Pedido Pago!
 
-# Orientações gerais 
-## Fluxo de desenvolvimento ideal
+# Fluxo de desenvolvimento ideal
 
 1. CS/ Mngt/ Marketing: Mapeamento de uma necessidade de nosso cliente (consumidor, gestor, etc..)
 2. Eng. Requisitos: especificações adicionais, maiores detalhamentos
