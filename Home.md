@@ -4,15 +4,13 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 
 ## Orientações Gerais
 
-**Cross-functional team development**
+### Cross-functional team development
 
-Composta por 1 "parent issue" e até 10 "relative issues":
+* descrição: composta por 1 "parent issue" e até 10 "relative issues"
+* labels: Parent
+* function: Eng. Requisitos
 
----
-labels: 'Parent'
-assignees: 'Eng. Requisitos'
-
----
+"Relative issues" em sequência:
 
 1. Descrição da dor/ necessidade (todos)
 2. Triagem e detalhamento (eng. de requisitos)
@@ -25,11 +23,13 @@ assignees: 'Eng. Requisitos'
 9. Comunicação com os clientes (sucesso de clientes)
 10. Feedback do resultado de negócio (sucesso de clientes)
 
-**Minor fine-tuning"
+### Minor fine-tuning
 
-Atividade pontual, específica para um time e, geralmente, de rápida resolução. Não requer divisão entre "parent" e "relative"
+* Descrição: atividade pontual, específica para um time e, geralmente, de rápida resolução. Não requer divisão entre "parent" e "relative"
+* labels: fine-tuning
+* function: a depender da natureza da atividades
 
-**Bug fix**
+### Bug fix
 
 ## E-commerce
 
