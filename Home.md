@@ -10,12 +10,14 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 ### Financeiro
 Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=2%3A2) no Figma
 
-#### Features
+**Features**
+
 1.
 2.
 3.
 
-#### Bugs
+**Bugs**
+
 1.
 2.
 3.
@@ -26,4 +28,4 @@ Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/
 ### RD Station
 
 ## Recursos tecnológicos
-### Autenticação
+### Mecanismo de Autenticação
