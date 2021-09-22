@@ -4,6 +4,33 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 
 ## Orientações Gerais
 
+**Cross-functional team development**
+
+Composta por 1 "parent issue" e até 10 "relative issues":
+
+---
+labels: 'Parent'
+assignees: 'Eng. Requisitos'
+
+---
+
+1. Descrição da dor/ necessidade (todos)
+2. Triagem e detalhamento (eng. de requisitos)
+3. Desenho do wireframe no Figma (designer)
+4. Tela em alta fidelidade no Figma (designer)
+5. Proposta de APIs (front-end)
+6. Documentação para desenvolvimento, incluindo testes (eng. de requisitos)
+7. Modelar os dados, programar a lógica e servir as APIs (back-end)
+8. Construção da view e consumo de APIs (front-end)
+9. Comunicação com os clientes (sucesso de clientes)
+10. Feedback do resultado de negócio (sucesso de clientes)
+
+**Minor fine-tuning"
+
+Atividade pontual, específica para um time e, geralmente, de rápida resolução. Não requer divisão entre "parent" e "relative"
+
+**Bug fix**
+
 ## E-commerce
 
 ## Painel Administrativo
