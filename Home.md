@@ -12,7 +12,7 @@ Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/
 
 **Features**
 
-1.
+1. [Tela de [relatório financeiro] da interface administrativa](https://github.com/pedidopago/planning/issues/620)
 2.
 3.
 
