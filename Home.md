@@ -11,8 +11,14 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=2%3A2) no Figma
 
 #### Features
+1.
+2.
+3.
 
 #### Bugds
+1.
+2.
+3.
 
 ## Marketplace
 
