@@ -15,7 +15,7 @@ Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/
 2.
 3.
 
-#### Bugds
+#### Bugs
 1.
 2.
 3.
