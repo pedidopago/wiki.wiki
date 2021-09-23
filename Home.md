@@ -4,6 +4,8 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 
 ## Orientações Gerais
 
+As issues no Github serão criadas a partir de 3 modelos, são eles: "cross-functional team development", "minor fine-tuning" e "bug fix". Ve
+
 ### Cross-functional team development
 
 * descrição: composta por 1 "parent issue" e até 10 "relative issues"
@@ -37,13 +39,15 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 ### Financeiro
 Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=2%3A448) no Figma
 
-**Features**
+**Cross-functional team development**
 
 1. [Tela de [relatório financeiro] da interface administrativa](https://github.com/pedidopago/planning/issues/620)
 2.
 3.
 
-**Bugs**
+** Minor fine-tuning**
+
+**Bug Fixes**
 
 1.
 2.
