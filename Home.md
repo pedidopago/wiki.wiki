@@ -45,7 +45,11 @@ Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/
 2.
 3.
 
-** Minor fine-tuning**
+**Minor fine-tuning**
+
+1.
+2.
+3.
 
 **Bug Fixes**
 
