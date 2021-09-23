@@ -35,7 +35,7 @@ A fim de não duplicar conteúdo, ficou estabelecido que a documentação seria 
 
 ## Painel Administrativo
 ### Financeiro
-Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=2%3A2) no Figma
+Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/Painel-Financeiro?node-id=2%3A448) no Figma
 
 **Features**
 
