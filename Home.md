@@ -62,5 +62,25 @@ Interfaces [Desktop e Mobile](https://www.figma.com/file/rCk1QpC3pAklZQDrH2qwlV/
 ## Integrações
 ### RD Station
 
+### Mobypharma (Fagron Tech)
+
+**Cross-functional team development**
+
+1. 
+2.
+3.
+
+**Minor fine-tuning**
+
+1.
+2.
+3.
+
+**Bug Fixes**
+
+1.
+2.
+3.
+
 ## Recursos tecnológicos
 ### Mecanismo de Autenticação
