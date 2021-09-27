@@ -15,6 +15,6 @@ https://petstore.swagger.io/#/
 https://www.postman.com/
 
 3.Estrutura e Padrão 
-![padrão](https://github.com/pedidopago/wiki/blob/8c0ba227d73e9e2b2ce51d5e53a39250b0de9f62/padrao1.png)
+ - ![padrão](https://github.com/pedidopago/wiki/blob/8c0ba227d73e9e2b2ce51d5e53a39250b0de9f62/padrao1.png)
 
 
