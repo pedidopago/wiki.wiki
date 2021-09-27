@@ -14,7 +14,7 @@ As issues no Github serão criadas a partir de 3 modelos, são eles: "cross-func
 
 "Relative issues" em sequência:
 
-1. Descrição da dor/ necessidade (todos)
+1. [Descrição da dor/ necessidade (todos)](https://github.com/pedidopago/wiki/wiki/Descri%C3%A7%C3%A3o-da-dor-com-5w2h#metodologia)
 2. Triagem e detalhamento (eng. de requisitos)
 3. Desenho do wireframe no Figma (designer)
 4. Tela em alta fidelidade no Figma (designer)
