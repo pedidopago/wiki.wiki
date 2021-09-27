@@ -30,7 +30,7 @@ Utilizamos a metodologia 5W2H explicada abaixo:
 > Ao acessar o menu principal, no dia XPTO de cada mês, ao clicar no botão Salvar - Quando a funcionalidade será acionada
 
     Where (Onde)
-> No modulo X do e-commerce, no micro-serviço Y, no menu Principal - onde será disponibilizada a UH 
+> No modulo X do e-commerce, no micro-serviço Y, no menu Principal - onde será disponibilizado o que será implementado?
 
     Who (Quem)
 > O cliente, o administrador, a PP, o sistema XYZ - quem terá acesso ou fará uso dessa UH     
