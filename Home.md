@@ -14,7 +14,9 @@ As issues no Github serão criadas a partir de 3 modelos, são eles: "cross-func
 
 "Relative issues" em sequência:
 
-### 1. Descrição da dor/ necessidade (todos)
+### 1. Descrição da dor/ necessidade 
+
+Responsáveis: Todos 
 
 Utilizamos a metodologia 5W2H explicada abaixo: 
 
@@ -41,21 +43,39 @@ Utilizamos a metodologia 5W2H explicada abaixo:
 
 ### 2. Triagem e detalhamento (eng. de requisitos)
 
+Responsáveis:
+
 ### 3. Desenho do wireframe no Figma (designer)
+
+Responsáveis:
 
 ### 4. Tela em alta fidelidade no Figma (designer)
 
+Responsáveis:
+
 ### 5. Proposta de APIs (front-end)
+
+Responsáveis:
 
 ### 6. Documentação para desenvolvimento, incluindo testes (eng. de requisitos)
 
+Responsáveis:
+
 ### 7. Modelar os dados, programar a lógica e servir as APIs (back-end)
+
+Responsáveis:
 
 ### 8. Construção da view e consumo de APIs (front-end)
 
+Responsáveis:
+
 ### 9. Comunicação com os clientes (sucesso de clientes)
 
+Responsáveis:
+
 ### 10. Feedback do resultado de negócio (sucesso de clientes)
+
+Responsáveis:
 
 ## Minor fine-tuning
 
